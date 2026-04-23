@@ -1,0 +1,150 @@
+Si vous êtes au Bénin et que vous cherchez une **bourse pour poursuivre vos études en français** après une licence en **Génie Logiciel**, voici plusieurs pistes à explorer, classées par type d'opportunités :
+
+---
+
+### **1. Bourses du Gouvernement Français**
+#### **a. Bourses Eiffel (Campus France)**
+- **Niveau** : Master (M1/M2) et Doctorat.
+- **Domaines** : Sciences de l’ingénieur (incluant le génie logiciel, l’informatique, l’IA, etc.).
+- **Montant** :
+  - Master : ~1 181 €/mois + avantages (logement, assurance).
+  - Doctorat : ~1 400 €/mois.
+- **Durée** : 12 à 36 mois (selon le niveau).
+- **Critères** :
+  - Âge : ≤ 25 ans pour le master, ≤ 30 ans pour le doctorat.
+  - Excellence académique (notes, classement).
+  - Projet d’études cohérent avec votre parcours.
+- **Candidature** :
+  - **Via votre université française d’accueil** (vous devez d’abord être admis dans un établissement français).
+  - Dossier à déposer entre **octobre et janvier** (pour une rentrée en septembre).
+- **Site** : [Campus France - Bourse Eiffel](https://www.campusfrance.org/fr/la-bourse-eiffel)
+
+#### **b. Bourses Excellence-Major (pour étudiants étrangers en France)**
+- **Pour qui** : Étudiants étrangers ayant fait leurs études secondaires dans un lycée français à l’étranger (ex : Lycée Béhanzin au Bénin).
+- **Niveau** : Licence → Master.
+- **Montant** : ~220 €/mois pendant 5 ans.
+- **Site** : [AEFE - Bourses Excellence-Major](https://www.aefe.fr/)
+
+---
+
+### **2. Bourses des Gouvernements Africains ou Organisations Régionales**
+#### **a. Bourses de la Francophonie (AUF)**
+- **Programme** : **Bourses d’excellence de la Francophonie** pour les masters et doctorats.
+- **Domaines** : Informatique, génie logiciel, IA, cybersécurité, etc.
+- **Montant** : Prise en charge des frais de scolarité + allocation mensuelle (~700 €).
+- **Critères** :
+  - Être ressortissant d’un pays francophone (Bénin éligible).
+  - Avoir un excellent dossier académique.
+- **Candidature** : Via le [site de l’AUF](https://www.auf.org/) (appels à candidatures publiés entre **janvier et mars**).
+
+#### **b. Bourses de la CEDEAO**
+- **Programme** : **Bourses pour les étudiants ouest-africains**.
+- **Niveau** : Master et Doctorat.
+- **Domaines** : Sciences et technologies (incluant l’informatique).
+- **Montant** : Variable (frais de scolarité + allocation).
+- **Site** : [CEDEAO - Bourses](https://www.ecowas.int/)
+
+#### **c. Bourses du Gouvernement Béninois**
+- **Programme** : **Bourses d’État** pour les étudiants méritants.
+- **Niveau** : Master à l’étranger (France, Canada, Belgique, etc.).
+- **Critères** :
+  - Avoir une licence avec mention (Assez Bien minimum).
+  - Passer un concours national (organisé par le **Ministère de l’Enseignement Supérieur**).
+- **Contact** : Direction des Bourses du Bénin (à Cotonou).
+
+---
+
+### **3. Bourses d’Universités Françaises ou Partenariats**
+#### **a. Bourses d’établissements français**
+Certaines universités françaises offrent des bourses aux étudiants internationaux :
+- **Université Paris-Saclay** : Bourses d’excellence pour les masters en informatique.
+  - Site : [Paris-Saclay - Bourses](https://www.universite-paris-saclay.fr/fr/formation/bourses-et-aides-financieres)
+- **Sorbonne Université** : Bourses pour les masters en sciences.
+  - Site : [Sorbonne - Bourses](https://www.sorbonne-universite.fr/)
+- **Université Grenoble Alpes** : Bourses pour les masters en IA, cybersécurité, etc.
+  - Site : [UGA - Bourses](https://www.univ-grenoble-alpes.fr/)
+
+#### **b. Partenariats Bénin-France**
+- **Programme** : **Coopération décentralisée** entre universités béninoises et françaises.
+  - Exemple : Partenariat entre l’**Université d’Abomey-Calavi (UAC)** et l’**Université de Bordeaux** ou **Université de Toulouse**.
+  - **Comment postuler** : Contacter le **Service des Relations Internationales de l’UAC** ou votre ancien département (Génie Logiciel).
+
+---
+
+### **4. Bourses d’Organisations Internationales**
+#### **a. Bourses de l’UNESCO**
+- **Programme** : **Bourses de l’UNESCO pour les pays en développement**.
+- **Domaines** : Sciences, ingénierie, TIC.
+- **Montant** : Variable (frais de scolarité + allocation).
+- **Site** : [UNESCO - Bourses](https://fr.unesco.org/)
+
+#### **b. Bourses de la Banque Mondiale (JJ/WBGSP)**
+- **Pour qui** : Étudiants des pays en développement (Bénin éligible).
+- **Niveau** : Master dans des universités partenaires (ex : Sciences Po, Université Paris-Dauphine).
+- **Domaines** : Développement, économie, mais aussi technologies (si lié au développement).
+- **Site** : [Banque Mondiale - Bourses](https://www.worldbank.org/en/programs/scholarships)
+
+---
+
+### **5. Bourses d’Entreprises ou Fondations**
+#### **a. Fondation TotalEnergies**
+- **Programme** : Bourses pour les étudiants en sciences et ingénierie.
+- **Critères** : Excellence académique + projet en lien avec l’énergie ou la tech.
+- **Site** : [Fondation TotalEnergies](https://fondation.totalenergies.com/)
+
+#### **b. Fondation Orange**
+- **Programme** : Bourses pour les femmes en STEM (Sciences, Tech, Ingénierie, Maths).
+- **Site** : [Fondation Orange](https://www.fondationorange.com/)
+
+#### **c. Google Africa Scholarship**
+- **Pour qui** : Étudiants africains en informatique.
+- **Niveau** : Certifications ou masters en tech (ex : IA, cloud, cybersécurité).
+- **Site** : [Google Africa Scholarships](https://www.udacity.com/google-scholarships)
+
+---
+
+### **6. Bourses pour des Formations Spécifiques**
+Si vous visez un domaine précis en génie logiciel, explorez :
+- **Cybersécurité** : Bourses de l’**ANSSI** (France) ou **CEA** (Commissariat à l’Énergie Atomique).
+- **Intelligence Artificielle** : Bourses de **l’Institut 3IA** (ex : 3IA Côte d’Azur).
+- **Data Science** : Bourses de **DataScientest** ou **Le Wagon**.
+
+---
+
+### **Étapes Clés pour Postuler**
+1. **Ciblez 3-5 programmes** en fonction de votre profil.
+2. **Préparez vos documents** :
+   - Relevés de notes (licence + relevés partiels si en cours de master).
+   - CV académique et professionnel.
+   - Lettre de motivation (adaptée à chaque bourse).
+   - Lettres de recommandation (2-3, de préférence de professeurs ou employeurs).
+   - Certificat de langue (DELF B2/C1 si requis).
+   - Projet d’études (pour les bourses comme Eiffel ou AUF).
+3. **Postulez en avance** (les délais sont souvent **6-12 mois avant la rentrée**).
+4. **Contactez les services des relations internationales** de votre université cible pour des conseils.
+
+---
+
+### **Exemples de Masters en France en Génie Logiciel**
+Voici quelques masters pertinents (recherchez les bourses associées) :
+- **Master Informatique** (Université Paris-Saclay, Sorbonne, Grenoble).
+- **Master Génie Logiciel** (Université de Bordeaux, Toulouse).
+- **Master Cybersécurité** (IMT Atlantique, ESIEA).
+- **Master Data Science/IA** (Université Côte d’Azur, Paris-Dauphine).
+- **Master Cloud Computing** (Université de Rennes 1).
+
+---
+
+### **Ressources Utiles**
+- **Campus France Bénin** : [https://www.bj.campusfrance.org/](https://www.bj.campusfrance.org/) (pour les démarches d’admission en France).
+- **AUF Bénin** : [https://www.auf.org/afrique-de-louest/benin/](https://www.auf.org/afrique-de-louest/benin/).
+- **Portail des Bourses** : [https://www.bourses-etudes.com/](https://www.bourses-etudes.com/).
+
+---
+
+### **Conseil Final**
+- **Commencez par les bourses Eiffel et AUF**, qui sont les plus adaptées à votre profil.
+- **Multipliez les candidatures** (au moins 5-10 bourses différentes).
+- **Améliorez votre niveau de français** (DELF B2 minimum, C1 idéal pour les bourses compétitives).
+
+Si vous avez un projet précis (ex : master en cybersécurité à Grenoble), je peux vous aider à affiner votre recherche ! Dites-moi aussi si vous visez un pays en particulier (France, Canada, Belgique, etc.)
