@@ -1,0 +1,5 @@
+langchain
+langchain-mistralai
+langchain-google-genai
+google-genai
+python-dotenv
