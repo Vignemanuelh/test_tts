@@ -44,7 +44,7 @@ client = Mistral(api_key=api_key)
 
 
 # Encode the audio file in base64
-with open("test_vocal.wav", "rb") as f:
+with open("WhatsApp Ptt 2026-04-13 at 10.24.52 AM.ogg", "rb") as f:
     content = f.read()
 audio_base64 = base64.b64encode(content).decode('utf-8')
 
@@ -59,7 +59,7 @@ chat_response = client.chat.complete(
             },
             {
                 "type": "text",
-                "text": "What's in this file?"
+                "text": "transcrir?"
             },
         ]
     }],
