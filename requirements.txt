@@ -4,3 +4,4 @@ mistralai
 langchain-google-genai
 google-genai
 python-dotenv
+piper-tts

@@ -59,7 +59,7 @@ chat_response = client.chat.complete(
             },
             {
                 "type": "text",
-                "text": "transcrir?"
+                "text": "Transcrire ce fichier en texte"
             },
         ]
     }],
